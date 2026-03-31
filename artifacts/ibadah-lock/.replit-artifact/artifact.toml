@@ -1,0 +1,27 @@
+kind = "mobile"
+previewPath = "/"
+title = "IbadahLock"
+version = "1.0.0"
+id = "artifacts/ibadah-lock"
+router = "expo-domain"
+
+[[integratedSkills]]
+name = "expo"
+version = "1.0.0"
+
+[[services]]
+ensurePreviewReachable = "/status"
+name = "expo"
+paths = [ "/" ]
+localPort = 22231
+
+[services.development]
+run = "pnpm --filter @workspace/ibadah-lock run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/ibadah-lock", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/ibadah-lock", "run", "serve" ]
+
+[services.env]
+PORT = "22231"
+BASE_PATH = "/"

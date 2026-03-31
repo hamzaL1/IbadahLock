@@ -1,0 +1,91 @@
+Tu es un développeur expert en Android (Kotlin) et Flutter. Ta mission est de créer une application mobile complète appelée “IbadahLock”.
+
+OBJECTIF :
+Créer une application Android qui aide les musulmans à ne pas rater leurs prières en bloquant les applications distrayantes (Instagram, TikTok, Snapchat, YouTube, jeux) pendant les heures de prière.
+
+IMPORTANT :
+
+L’application fonctionne uniquement sur Android
+Le blocage d’applications doit être RÉEL (pas simulé)
+Utiliser Accessibility Service pour détecter les apps ouvertes
+Le code doit être prêt à être utilisé dans Android Studio
+
+FONCTIONNALITÉS PRINCIPALES :
+
+HEURES DE PRIÈRE
+Intégrer Aladhan API pour récupérer les horaires selon la localisation
+Permettre à l’utilisateur de choisir la méthode de calcul (MWL, ISNA, etc.)
+Sauvegarder les horaires localement pour fonctionner offline
+SYSTÈME DE BLOCAGE (FEATURE PRINCIPALE)
+Créer un Accessibility Service en Kotlin
+Détecter l’ouverture d’applications
+Maintenir une liste d’apps bloquées (Instagram, TikTok, Snapchat…)
+Si une app bloquée est ouverte pendant une prière :
+→ afficher un écran de blocage (BlockActivity)
+ÉCRAN DE BLOCAGE (BlockActivity)
+UI moderne (fond sombre, style islamique)
+Message : “C’est l’heure de la prière 🕌”
+Bouton : “J’ai prié”
+Timer (10 à 20 minutes)
+Empêcher le retour arrière
+Relancer automatiquement si fermé
+PERSONNALISATION
+Choix des apps à bloquer
+Choix des prières à activer (Fajr, Dhuhr, Asr, Maghrib, Isha)
+Durée de blocage personnalisable
+LOGIQUE MÉTIER
+Détecter si on est dans une plage de prière
+Ajouter une tolérance (ex: 15 minutes après Adhan)
+Empêcher le spam du bouton “J’ai prié” (cooldown)
+NOTIFICATIONS
+Notification à chaque Adhan
+Rappel si la prière n’est pas validée
+INTERFACE UTILISATEUR (FLUTTER)
+Écran principal :
+prochaine prière
+countdown
+statut du mode blocage
+Écran sélection des apps
+Écran statistiques (streak, progression)
+Paramètres complets
+ARCHITECTURE
+Clean Architecture ou MVVM
+Séparer Flutter (UI) et Kotlin (logique Android)
+Communication via Platform Channels
+PERMISSIONS ANDROID
+Accessibility Service (obligatoire)
+Usage Stats (optionnel)
+Foreground Service
+SÉCURITÉ
+Détecter si l’utilisateur quitte l’écran de blocage
+Relancer automatiquement
+Rendre la désactivation difficile (sans être intrusive)
+
+TECH STACK :
+
+Flutter (UI)
+Kotlin (blocage Android natif)
+Firebase (authentification, base de données, notifications)
+Aladhan API (heures de prière)
+
+CE QUE JE VEUX :
+
+Structure complète du projet
+Code du Accessibility Service (Kotlin)
+Code complet du BlockActivity
+Communication Flutter ↔ Kotlin (Platform Channels)
+UI Flutter complète
+Instructions pour tester sur Android Studio
+
+IMPORTANT :
+
+Code propre, structuré, commenté
+Architecture scalable
+Explications claires étape par étape
+Code prêt à copier-coller et exécuter
+
+Commence par :
+
+Architecture globale
+Setup du projet
+Implémentation du système de blocage

@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "9SY5ClbGSbSmz7fptCbW2"
+uri = "file://artifacts/ibadah-lock/assets/images/icon.png"
+type = "image"
+title = "ibadah lock app icon"
